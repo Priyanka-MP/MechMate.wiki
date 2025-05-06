@@ -1,11 +1,11 @@
 Create directory mechmate-backend
-
-Install python and venv-
 `mkdir mechmate-backend`
 `cd mechmate-backend`
 
+Install python and venv-
 `python3 -m venv venv`
 `source venv/bin/activate`
+
 Install fastapi and uvicorn-
 `pip install fastapi uvicorn
 pip freeze > requirements.txt
