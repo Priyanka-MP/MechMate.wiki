@@ -1,4 +1,4 @@
-** Welcome to the MechMate wiki!**
+**# Hello readers, WELCOME to MECHMATE application:-)**
 
 🚗 Project Overview: MechMate Roadside Assistance App
 Objective: Develop a functional prototype of the MechMate app, focusing on core features and integrating DevOps practices for deployment and scalability.
